@@ -1,0 +1,9 @@
+﻿CREATE TABLE [dbo].[FileTag]
+(
+	[FileTagId] INT IDENTITY PRIMARY KEY,
+	[FileInfoId] INT NOT NULL
+		FOREIGN KEY REFERENCES FileInfo(FileInfoId) 
+		ON DELETE CASCADE ,
+
+	[Tag] VARCHAR(20) NOT NULL
+)

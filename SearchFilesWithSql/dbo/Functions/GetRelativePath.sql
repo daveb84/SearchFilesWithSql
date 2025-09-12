@@ -1,0 +1,10 @@
+﻿
+CREATE   FUNCTION GetRelativePath(
+	@Root VARCHAR(2000),
+	@Path VARCHAR(2000)
+) 
+RETURNS VARCHAR(2000)
+AS
+BEGIN
+	RETURN SUBSTRING(@Path, LEN(@Root) + 2, LEN(@Path))
+END

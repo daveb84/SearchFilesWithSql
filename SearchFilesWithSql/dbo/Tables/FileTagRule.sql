@@ -1,0 +1,5 @@
+﻿CREATE TABLE [dbo].[FileTagRule]
+(
+	[Tag] VARCHAR(20) PRIMARY KEY,
+	[PathRegex] VARCHAR(200) NOT NULL
+)
