@@ -1,4 +1,4 @@
-# Search File with SQL
+# Search Files with SQL
 
 Search files from your local file system with SQL.  I wrote this originally to assist in searching across multiple of repositories of source code, looking for uses of shared code. It can be configured to work with any text-based files.
 
